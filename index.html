@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ornativa | Modern Maharani Fine Indian Jewellery</title>
+  <meta name="description" content="Ornativa is a luxury Indian jewellery maison offering rings, necklaces, earrings, bracelets, and pendants in gold, diamond, ruby, emerald, pearl, and more." />
+  <meta name="keywords" content="luxury jewellery India, Indian bridal jewellery, gold jewellery, diamond rings, emerald choker, ruby jewellery, Ornativa" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://example.com/" />
+  <meta property="og:title" content="Ornativa | Modern Maharani Fine Indian Jewellery" />
+  <meta property="og:description" content="Minimal luxury Indian jewellery inspired by heritage craft and modern elegance." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero.png?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;650;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "JewelryStore",
+    "name": "Ornativa",
+    "description": "Luxury Indian jewellery brand with Modern Maharani styling.",
+    "url": "https://example.com/",
+    "logo": "https://example.com/assets/images/logo.png",
+    "sameAs": ["https://instagram.com/ornativa"],
+    "contactPoint": [{"@type":"ContactPoint","contactType":"customer service","email":"concierge@ornativa.example","telephone":"+91-00000-00000"}]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Ornativa home"><img src="assets/images/logo.png" alt="Ornativa logo" /><span>Ornativa</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#collections">Collections</a>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#concierge">Concierge</a>
+      </nav>
+      <a class="btn secondary" href="#catalogue">Explore</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Modern Maharani Fine Jewellery</p>
+          <h1>Heritage jewels, edited for modern luxury.</h1>
+          <p>Ornativa blends Indian motifs, precious metals, and refined minimalism across rings, necklaces, earrings, bracelets, and pendants.</p>
+          <div class="hero-actions">
+            <a class="btn ruby" href="#catalogue">Shop the catalogue</a>
+            <a class="btn secondary" href="downloads/Jewellery+Details.pdf" download>Download catalogue</a>
+          </div>
+          <div class="stat-strip" aria-label="Catalogue summary">
+            <div class="stat"><strong id="statProducts">10</strong><span>Products</span></div>
+            <div class="stat"><strong>5</strong><span>Categories</span></div>
+            <div class="stat"><strong>4</strong><span>Collections</span></div>
+            <div class="stat"><strong>24K</strong><span>Luxury feel</span></div>
+          </div>
+        </div>
+        <div class="hero-card"><img src="assets/images/hero.png?v=3" alt="Ornativa luxury jewellery hero visual" /></div>
+      </div>
+    </section>
+
+    <section id="collections">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Collections</p>
+            <h2>Curated Indian opulence.</h2>
+          </div>
+          <p class="section-lead">A refined edit of rings, necklaces, earrings, bracelets, and pendants for intimate celebrations and everyday elegance.</p>
+        </div>
+        <div class="feature-row">
+          <article class="feature"><strong>Noor Heritage</strong><h3>Diamond Light</h3><p>Classic diamond jewellery in refined gold settings.</p></article>
+          <article class="feature"><strong>Rajputana Emeralds</strong><h3>Ceremonial Green</h3><p>Emerald-led statements inspired by palace craft.</p></article>
+          <article class="feature"><strong>Kamal Divine</strong><h3>Sacred Minimalism</h3><p>Symbolic pendants with delicate devotional detail.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogue">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Catalogue</p>
+            <h2>Search, filter, download.</h2>
+          </div>
+          <p class="section-lead">Explore the Ornativa catalogue by design, material, gemstone, occasion, collection, and price.</p>
+        </div>
+        <div class="filters-panel" aria-label="Catalogue filters">
+          <div class="search-row">
+            <input id="searchInput" type="search" placeholder="Search by name, SKU, material, gemstone..." aria-label="Search products" />
+            <select id="categoryFilter" aria-label="Filter by category"><option value="">All categories</option></select>
+            <select id="metalFilter" aria-label="Filter by metal"><option value="">All metals</option></select>
+            <select id="gemstoneFilter" aria-label="Filter by gemstone"><option value="">All gemstones</option></select>
+          </div>
+          <div class="filter-row">
+            <select id="occasionFilter" aria-label="Filter by occasion"><option value="">All occasions</option></select>
+            <select id="collectionFilter" aria-label="Filter by collection"><option value="">All collections</option></select>
+            <input id="minPrice" type="number" min="0" step="1000" placeholder="Min price" aria-label="Minimum price" />
+            <input id="maxPrice" type="number" min="0" step="1000" placeholder="Max price" aria-label="Maximum price" />
+          </div>
+          <div class="catalog-actions">
+            <button id="resetFilters" class="secondary" type="button">Reset filters</button>
+            <button id="downloadFiltered" type="button">Download filtered PDF</button>
+            <button id="downloadFull" class="secondary" type="button">Download full PDF</button>
+          </div>
+        </div>
+        <p id="resultCount" class="section-lead"></p>
+        <div id="productGrid" class="grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-panel">
+        <p class="eyebrow">About Ornativa</p>
+        <h2>Minimal form. Indian soul.</h2>
+        <p>Ornativa is imagined as a luxury jewellery maison rooted in Indian symbolism, festive colour, and heirloom materials. The visual language uses ivory space, antique gold, ruby, emerald, turquoise, and silver accents to keep the experience premium without visual clutter.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-panel">
+          <p class="eyebrow">Contact</p>
+          <h2>Book a private consultation.</h2>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:concierge@ornativa.example">concierge@ornativa.example</a></li>
+            <li>Phone / WhatsApp: <a href="tel:+910000000000">+91 00000 00000</a></li>
+            <li>Store: Ornativa Flagship, Jewellery District, Jaipur, India</li>
+            <li>Instagram: <a href="https://instagram.com/ornativa" rel="noopener">@ornativa</a></li>
+          </ul>
+        </div>
+        <form class="contact-panel" name="ornativa-contact">
+          <label>Name<input type="text" name="name" placeholder="Your name" /></label>
+          <label>Email<input type="email" name="email" placeholder="you@example.com" /></label>
+          <label>Interest<select name="interest"><option>Private consultation</option><option>Bridal collection</option><option>Custom order</option></select></label>
+          <label>Message<textarea name="message" rows="4" placeholder="Tell us what you are looking for"></textarea></label>
+          <button type="button">Send enquiry</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="concierge">
+      <div class="container flowise-panel">
+        <p class="eyebrow">AI Concierge</p>
+        <h2>Personal jewellery concierge.</h2>
+        <p class="section-intro">Discover pieces, compare collections, and request private appointments with Ornativa’s jewellery concierge.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Ornativa. All rights reserved.</span>
+      <span>Modern Maharani fine jewellery.</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" integrity="sha512-qZvrmS2ekKPF2mSznTQsxqPgnpkI4DNTyRt5sYj7DGwFic0WhZc3qHPHqBAAlSkFS2zheN53ygw3sW2KBA8H9A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="assets/js/app.js"></script>
+
+  <!-- Flowise Concierge Chatbot -->
+  <script type="module">
+      import Chatbot from "https://cdn.jsdelivr.net/npm/flowise-embed/dist/web.js"
+      Chatbot.init({
+          chatflowid: "95fccb70-8681-499f-8a8d-53b8c7b6a510",
+          apiHost: "https://cloud.flowiseai.com",
+      })
+  </script>
+</body>
+</html>
